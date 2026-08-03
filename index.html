@@ -4,115 +4,128 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Shubham Gupta – Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
-  <style>
-    * {margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
-    body {background:#0f0f0f;color:#e5e5e5;line-height:1.6;}
-    a {text-decoration:none;color:inherit;}
-    header {background:#121212;position:sticky;top:0;z-index:10;}
-    .container {max-width:1000px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:20px;}
-    .logo {color:#58a6ff;font-weight:700;font-size:1.25rem;}
-    .nav-links a {margin-left:24px;color:#e5e5e5;font-weight:500;}
-    .nav-links a:hover {color:#58a6ff;}
-    main {max-width:800px;margin:0 auto;padding:60px 20px;text-align:center;}
-    .profile-pic {width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid #58a6ff;cursor:pointer;margin-bottom:20px;}
-    @media(max-width:600px){.profile-pic{width:80px;height:80px;}}
-    h1 {font-size:2rem;margin-bottom:12px;color:#fff;}
-    .bio {max-width:600px;margin:0 auto 16px;color:#ccc;}
-    .resume-link, .resume-btn {
-      display:inline-block;
-      margin-top:12px;
-      background:#58a6ff;
-      color:#0f0f0f;
-      padding:10px 20px;
-      border-radius:6px;
-      font-weight:600;
-      transition:background 0.2s ease;
-    }
-    .resume-link:hover, .resume-btn:hover {background:#0072e0;color:#fff;}
-    .skills {margin-top:50px;text-align:left;}
-    .skills h2 {font-size:1.5rem;margin-bottom:16px;color:#fff;text-align:center;}
-    .skills p {max-width:700px;margin:0 auto 12px;color:#ccc;line-height:1.4;}
-    .skills strong {color:#fff;}
-    .experience {margin-top:50px;}
-    .experience h2 {font-size:1.5rem;margin-bottom:16px;color:#fff;}
-    .experience ul {list-style:disc inside;max-width:700px;margin:0 auto;text-align:left;color:#ccc;}
-    .experience li {margin-bottom:12px;line-height:1.4;}
-    .experience strong {color:#fff;}
-    .modal {display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);justify-content:center;align-items:center;}
-    .modal img {max-width:90%;max-height:90%;border-radius:10px;border:4px solid #58a6ff;}
-    footer {background:#121212;text-align:center;padding:20px 0;margin-top:60px;}
-    .socials {display:flex;justify-content:center;gap:16px;margin-bottom:12px;}
-    .social-icon {width:16px;height:16px;fill:#e5e5e5;transition:fill .2s;}
-    .socials a:hover .social-icon {fill:#58a6ff;}
-    .copyright {font-size:.75rem;color:#777;}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
+
+  <header id="navbar">
     <div class="container">
       <a href="index.html" class="logo">Shubham Gupta</a>
       <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
         <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <img src="assets/profile.jpg" alt="Shubham Gupta" class="profile-pic" onclick="openModal()"/>
-    <h1>Hi, I’m Shubham Gupta</h1>
-    <p class="bio">
-      I’m a recent B.S. in Computer Science graduate from the University of Idaho, driven to lead teams and deliver production-ready software in web development, AI, and real-time systems. I’ve built large-scale React/Next.js dashboards, custom CNNs for object detection, and adversarial ML defenses.
-    </p>
-    <a href="assets/Resume.pdf" class="resume-btn" target="_blank" rel="noopener">View My Resume</a>
+  <div class="billboard">
+    <div class="vignette"></div>
+    <div class="billboard-content">
+      <h1 class="billboard-title">RESUMEMAGNET</h1>
+      <div class="billboard-meta">
+        <span class="match">98% Match</span>
+        <span class="year">2025</span>
+        <span class="rating">AI / Full-Stack</span>
+      </div>
+      <p class="billboard-description">
+        A Next.js 14 AI tool that helps international STEM students generate tailored, visa-aware resumes and cover letters for OPT/CPT job opportunities.
+      </p>
+      <div class="billboard-buttons">
+        <a href="https://github.com/skgtheking/resumemagnet" class="btn btn-play" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          View Project
+        </a>
+        <a href="assets/Resume.pdf" class="btn btn-more" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg>
+          My Resume
+        </a>
+      </div>
+    </div>
+  </div>
 
-    <section class="skills">
-      <h2>Skills</h2>
-      <p><strong>Programming Languages:</strong> C, C++, Java, Python, Bash, C#, JavaScript/TypeScript, SQL</p>
-      <p><strong>Technologies and Frameworks:</strong> Linux, Windows, MySQL/PostgreSQL, REST APIs, AWS (EC2, Lambda), Azure, Docker, Kubernetes, Git/GitHub, React.js, Angular.js, Unreal Engine 5, TensorFlow, PyTorch, OpenCV, Pandas, NumPy, HTML5, CSS3, CI/CD (Jenkins, GitHub Actions), Technical Documentation, .NET</p>
-      <p><strong>Focus Areas:</strong> Software Delivery and Deployment, API Integration, Systems Design and Architecture, AI/ML (Deep Learning, Adversarial ML, Machine Vision), Real-Time Systems, Containerization and DevOps, Agile/Scrum Methodologies</p>
-    </section>
+  <div class="rows-container">
+    
+    <div class="project-row">
+      <h2 class="row-title">Top Picks for You</h2>
+      <div class="row-posters">
+        <a href="https://github.com/skgtheking/resumemagnet" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-1"></div>
+          <div class="card-info">
+            <h3>ResumeMagnet</h3>
+            <span class="card-tag">AI / Next.js</span>
+            <p>ATS-optimized resume generator.</p>
+          </div>
+        </a>
+        <a href="https://github.com/AankitPaudel/NewFinal-One" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-2"></div>
+          <div class="card-info">
+            <h3>Dr. AI Soule</h3>
+            <span class="card-tag">UE5 / GPT-4 RAG</span>
+            <p>3D virtual professor avatar.</p>
+          </div>
+        </a>
+      </div>
+    </div>
 
-    <section class="experience">
-      <h2>Experience</h2>
-      <ul>
-        <li>
-          <strong>Software Engineer (Capstone Project)</strong>, University of Idaho (Sep 2024 – Apr 2025) – Led a 3-person team to build “Dr. AI Soule,” a UE5-based virtual professor with GPT-4 RAG integration, reducing response latency by 30%.
-        </li>
-        <li>
-          <strong>Computer Science Tutor</strong>, University of Idaho (Aug 2023 – May 2025) – Provided one-on-one and group tutoring in C, C++, data structures, and assembly, boosting student performance across core CS courses.
-        </li>
-      </ul>
-    </section>
-  </main>
+    <div class="project-row">
+      <h2 class="row-title">Applied Machine Learning & Vision</h2>
+      <div class="row-posters">
+        <a href="https://github.com/skgtheking/realtimeobjectdetection" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-3"></div>
+          <div class="card-info">
+            <h3>Object Detection</h3>
+            <span class="card-tag">Python / CNN</span>
+            <p>Custom-trained CNN tracking via webcams.</p>
+          </div>
+        </a>
+        <a href="https://github.com/skgtheking/face-mask-detection" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-4"></div>
+          <div class="card-info">
+            <h3>Face Mask Detector</h3>
+            <span class="card-tag">TensorFlow</span>
+            <p>Real-time deep learning classification.</p>
+          </div>
+        </a>
+        <a href="https://github.com/skgtheking/hand_mouse" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-5"></div>
+          <div class="card-info">
+            <h3>Virtual Hand Mouse</h3>
+            <span class="card-tag">MediaPipe</span>
+            <p>Touchless gesture mouse system.</p>
+          </div>
+        </a>
+      </div>
+    </div>
 
-  <div class="modal" id="modal" onclick="closeModal()">
-    <img src="assets/profile.jpg" alt="Shubham Gupta"/>
+    <div class="project-row">
+      <h2 class="row-title">Trending Utilities & Extensions</h2>
+      <div class="row-posters">
+        <a href="https://github.com/skgtheking/spotify-ad-skipper" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-6"></div>
+          <div class="card-info">
+            <h3>Spotify Ad-Blocker</h3>
+            <span class="card-tag">JS / DOM</span>
+            <p>Chrome Extension to mute browser audio ads.</p>
+          </div>
+        </a>
+        <a href="https://github.com/skgtheking/mood-playlist-generator" class="row-card" target="_blank" rel="noopener">
+          <div class="card-gradient bg-glow-7"></div>
+          <div class="card-info">
+            <h3>Mood Playlist</h3>
+            <span class="card-tag">FastAPI / React</span>
+            <p>CV app analyzing facial metrics for music.</p>
+          </div>
+        </a>
+      </div>
+    </div>
   </div>
 
   <footer>
-    <div class="socials">
-      <a href="https://linkedin.com/in/shubham-gupta-891a831b2/" target="_blank" rel="noopener">
-        <svg class="social-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M22.23 0H1.77C..."/></svg>
-      </a>
-      <a href="#" target="_blank" rel="noopener">
-        <svg class="social-icon" viewBox="0 0 24 24">
-          <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2"/>
-          <line x1="6" y1="18" x2="18" y2="6" stroke="currentColor" stroke-width="2"/>
-        </svg>
-      </a>
-      <a href="https://github.com/skgtheking" target="_blank" rel="noopener">
-        <svg class="social-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58..."/></svg>
-      </a>
-    </div>
     <p class="copyright">© 2025 Shubham Gupta. All rights reserved.</p>
   </footer>
 
-  <script>
-    function openModal(){ document.getElementById('modal').style.display='flex'; }
-    function closeModal(){ document.getElementById('modal').style.display='none'; }
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
