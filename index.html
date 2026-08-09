@@ -3,129 +3,85 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Shubham Gupta – Portfolio</title>
+  <title>Shubham Gupta – Software Engineer</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <header id="navbar">
+  <header>
     <div class="container">
       <a href="index.html" class="logo">Shubham Gupta</a>
       <nav class="nav-links">
         <a href="index.html" class="active">Home</a>
         <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="billboard">
-    <div class="vignette"></div>
-    <div class="billboard-content">
-      <h1 class="billboard-title">RESUMEMAGNET</h1>
-      <div class="billboard-meta">
-        <span class="match">98% Match</span>
-        <span class="year">2025</span>
-        <span class="rating">AI / Full-Stack</span>
-      </div>
-      <p class="billboard-description">
-        A Next.js 14 AI tool that helps international STEM students generate tailored, visa-aware resumes and cover letters for OPT/CPT job opportunities.
-      </p>
-      <div class="billboard-buttons">
-        <a href="https://github.com/skgtheking/resumemagnet" class="btn btn-play" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
-          View Project
-        </a>
-        <a href="assets/Resume.pdf" class="btn btn-more" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg>
-          My Resume
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <div class="rows-container">
+  <main>
     
-    <div class="project-row">
-      <h2 class="row-title">Top Picks for You</h2>
-      <div class="row-posters">
-        <a href="https://github.com/skgtheking/resumemagnet" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-1"></div>
-          <div class="card-info">
-            <h3>ResumeMagnet</h3>
-            <span class="card-tag">AI / Next.js</span>
-            <p>ATS-optimized resume generator.</p>
-          </div>
-        </a>
-        <a href="https://github.com/AankitPaudel/NewFinal-One" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-2"></div>
-          <div class="card-info">
-            <h3>Dr. AI Soule</h3>
-            <span class="card-tag">UE5 / GPT-4 RAG</span>
-            <p>3D virtual professor avatar.</p>
-          </div>
-        </a>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Hi, I'm Shubham.</h1>
+        <h2 class="hero-subtitle">Software Engineer & AI Enthusiast</h2>
+        <p class="hero-desc">
+          I build scalable backend systems, applied machine learning models, and clean full-stack applications. Recent Computer Science graduate from the University of Idaho actively looking for full-time roles.
+        </p>
+        <div class="hero-buttons">
+          <a href="projects.html" class="btn btn-primary">
+            View My Work
+          </a>
+          <a href="assets/Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+            View Resume
+          </a>
+        </div>
       </div>
-    </div>
+      <div class="hero-image">
+        <img src="assets/profile.jpg" alt="Shubham Gupta" />
+      </div>
+    </section>
 
-    <div class="project-row">
-      <h2 class="row-title">Applied Machine Learning & Vision</h2>
-      <div class="row-posters">
-        <a href="https://github.com/skgtheking/realtimeobjectdetection" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-3"></div>
-          <div class="card-info">
-            <h3>Object Detection</h3>
-            <span class="card-tag">Python / CNN</span>
-            <p>Custom-trained CNN tracking via webcams.</p>
-          </div>
-        </a>
-        <a href="https://github.com/skgtheking/face-mask-detection" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-4"></div>
-          <div class="card-info">
-            <h3>Face Mask Detector</h3>
-            <span class="card-tag">TensorFlow</span>
-            <p>Real-time deep learning classification.</p>
-          </div>
-        </a>
-        <a href="https://github.com/skgtheking/hand_mouse" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-5"></div>
-          <div class="card-info">
-            <h3>Virtual Hand Mouse</h3>
-            <span class="card-tag">MediaPipe</span>
-            <p>Touchless gesture mouse system.</p>
-          </div>
-        </a>
-      </div>
-    </div>
+    <section class="featured-projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        
+        <div class="card">
+          <h3>ResumeMagnet</h3>
+          <p>An AI-powered Next.js tool that helps international STEM students generate tailored, visa-aware resumes and cover letters.</p>
+          <a href="https://github.com/skgtheking/resumemagnet" target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
+        </div>
 
-    <div class="project-row">
-      <h2 class="row-title">Trending Utilities & Extensions</h2>
-      <div class="row-posters">
-        <a href="https://github.com/skgtheking/spotify-ad-skipper" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-6"></div>
-          <div class="card-info">
-            <h3>Spotify Ad-Blocker</h3>
-            <span class="card-tag">JS / DOM</span>
-            <p>Chrome Extension to mute browser audio ads.</p>
-          </div>
-        </a>
-        <a href="https://github.com/skgtheking/mood-playlist-generator" class="row-card" target="_blank" rel="noopener">
-          <div class="card-gradient bg-glow-7"></div>
-          <div class="card-info">
-            <h3>Mood Playlist</h3>
-            <span class="card-tag">FastAPI / React</span>
-            <p>CV app analyzing facial metrics for music.</p>
-          </div>
-        </a>
+        <div class="card">
+          <h3>Dr. AI Soule</h3>
+          <p>A GPT-4 powered 3D virtual professor built in Unreal Engine 5 with dynamic RAG conversational memory and real-time speech.</p>
+          <a href="https://github.com/AankitPaudel/NewFinal-One" target="_blank" rel="noopener">
+            View on GitHub →
+          </a>
+        </div>
+
       </div>
-    </div>
-  </div>
+    </section>
+
+  </main>
 
   <footer>
-    <p class="copyright">© 2025 Shubham Gupta. All rights reserved.</p>
+    <div class="socials">
+      <a href="https://linkedin.com/in/shubham-gupta-891a831b2/" target="_blank" rel="noopener">
+        <svg class="social-icon" viewBox="0 0 24 24"><path d="M22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24H22.23c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0zM7.09 20.45H3.63V9.04h3.46v11.41zm-1.73-13c-1.16 0-2.08-.93-2.08-2.08 0-1.15.93-2.08 2.08-2.08s2.08.93 2.08 2.08c0 1.15-.93 2.08-2.08 2.08zm14.66 13h-3.46v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67h-3.46V9.04h3.32v1.56h.05c.46-.87 1.59-1.79 3.28-1.79 3.5 0 4.15 2.31 4.15 5.31v6.34z"/></svg>
+      </a>
+      <a href="https://github.com/skgtheking" target="_blank" rel="noopener">
+        <svg class="social-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.1 0 0 .67-.21 2.2.82A7.65 7.65 0 018 4.58c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82 .44 1.09.16 1.9.08 2.1.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+    </div>
+    <p class="copyright">© 2026 Shubham Gupta. All rights reserved.</p>
   </footer>
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
 </body>
 </html>

@@ -1,9 +1,11 @@
-// Change navbar background on scroll
+// Select the header element
+const header = document.querySelector('header');
+
+// Listen for the scroll event
 window.addEventListener('scroll', () => {
-  const navbar = document.getElementById('navbar');
   if (window.scrollY > 50) {
-    navbar.classList.add('nav-scrolled');
+    header.classList.add('nav-scrolled');
   } else {
-    navbar.classList.remove('nav-scrolled');
+    header.classList.remove('nav-scrolled');
   }
 });
