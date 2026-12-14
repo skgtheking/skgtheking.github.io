@@ -1,87 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Shubham Gupta – Software Engineer</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shubham Gupta builds software products, backend systems, and evaluations for AI agents. Explore his projects and engineering experience.">
+  <meta name="theme-color" content="#14151a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shubham Gupta | Software Engineer">
+  <meta property="og:description" content="Software engineering, AI evaluation, and independent products.">
+  <meta property="og:url" content="https://skgtheking.github.io/">
+  <title>Shubham Gupta | Software Engineer</title>
+  <link rel="canonical" href="https://skgtheking.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-
-  <header>
-    <div class="container">
-      <a href="index.html" class="logo">Shubham Gupta</a>
-      <nav class="nav-links">
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">Shubham Gupta</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    
-    <section class="hero">
-      <div class="hero-content">
-        <h1 class="hero-title">Hi, I'm Shubham.</h1>
-        <h2 class="hero-subtitle">Software Engineer & AI Enthusiast</h2>
-        <p class="hero-desc">
-          I build scalable backend systems, applied machine learning models, and clean full-stack applications. Recent Computer Science graduate from the University of Idaho actively looking for full-time roles.
-        </p>
-        <div class="hero-buttons">
-          <a href="projects.html" class="btn btn-primary">
-            View My Work
-          </a>
-          <a href="assets/Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
-            View Resume
-          </a>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Software Engineer · AI Evaluation</p>
+        <h1 id="intro">Shubham<br>Gupta<span>.</span></h1>
+        <p class="hero-description">I build software products and backend systems, and design evaluations that uncover where AI agents fail.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projects">Explore my work</a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
         </div>
       </div>
-      <div class="hero-image">
-        <img src="assets/profile.jpg" alt="Shubham Gupta" />
+      <figure class="portrait">
+        <img src="assets/profile.jpg" alt="Portrait of Shubham Gupta" width="3024" height="4032" fetchpriority="high">
+        <figcaption>Kolkata, India <span>University of Idaho ’25</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Featured projects</h2>
+        <a class="text-link" href="#archive">Browse all projects</a>
+      </div>
+      <div class="featured-grid">
+        <article class="featured">
+          <div class="project-cover cover-vyren">
+            <span class="project-status">Working prototype</span>
+            <h3>Vyren</h3>
+          </div>
+          <div class="project-content">
+            <p>A lead management prototype for boutique web studios. The demo includes a six-stage pipeline, lead notes, CSV export, and follow-up previews that account for consent.</p>
+            <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          </div>
+        </article>
+        <article class="featured">
+          <div class="project-cover cover-aurev">
+            <span class="project-status">Co-founder · Prelaunch</span>
+            <h3>Aurev</h3>
+          </div>
+          <div class="project-content">
+            <p>An India-focused dating app. The Expo prototype lets visitors try onboarding, discover fictional profiles, and explore simulated matches and conversations.</p>
+            <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>TypeScript</li></ul>
+            <a class="text-link" href="https://github.com/skgtheking/aurev" aria-label="View Aurev source on GitHub">View source</a>
+          </div>
+        </article>
+        <article class="featured">
+          <div class="project-cover cover-sponsor">
+            <span class="project-status">Product concept</span>
+            <h3>SponsorPath</h3>
+          </div>
+          <div class="project-content">
+            <p>A concept for a sponsorship-aware job search platform. The initial scope covers job discovery and work authorization information for candidates exploring roles in the U.S., U.K., and Australia.</p>
+          </div>
+        </article>
+        <article class="featured">
+          <div class="project-cover cover-soule">
+            <span class="project-status">Award-winning capstone</span>
+            <h3>Dr. AI Soule</h3>
+          </div>
+          <div class="project-content">
+            <p>I led a three-person team building a voice-enabled virtual professor. An Unreal Engine avatar paired real-time speech with GPT-4 and retrieval-augmented generation.</p>
+            <ul class="tags" aria-label="Technologies"><li>Unreal Engine 5</li><li>GPT-4</li><li>RAG</li></ul>
+            <a class="text-link" href="https://github.com/AankitPaudel/NewFinal-One" aria-label="View Dr. AI Soule capstone repository">View team repository</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="featured-projects">
-      <h2>Featured Projects</h2>
-      <div class="projects-grid">
-        
-        <div class="card">
-          <h3>ResumeMagnet</h3>
-          <p>An AI-powered Next.js tool that helps international STEM students generate tailored, visa-aware resumes and cover letters.</p>
-          <a href="https://github.com/skgtheking/resumemagnet" target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="shell experience-layout">
+        <div>
+          <h2 id="experience-title">Experience</h2>
+          <p class="section-intro">AI agent evaluation, software engineering, and computer science instruction.</p>
         </div>
-
-        <div class="card">
-          <h3>Dr. AI Soule</h3>
-          <p>A GPT-4 powered 3D virtual professor built in Unreal Engine 5 with dynamic RAG conversational memory and real-time speech.</p>
-          <a href="https://github.com/AankitPaudel/NewFinal-One" target="_blank" rel="noopener">
-            View on GitHub →
-          </a>
+        <div class="roles">
+          <article class="role">
+            <p class="role-org">Mercor <span>2026</span></p>
+            <h3>AI Evaluation &amp; Systems Engineer</h3>
+            <p>Designed multimodal agent evaluations and authored Python debugging benchmarks with deterministic pytest regression suites. Analyzed failure modes and reviewed software engineering tasks in existing codebases.</p>
+          </article>
+          <article class="role">
+            <p class="role-org">University of Idaho <span>2024–2025</span></p>
+            <h3>Capstone Engineering Lead</h3>
+            <p>Led development of Dr. AI Soule, improved response latency by about 30%, and received the capstone award for Best Technical Presentation.</p>
+          </article>
+          <article class="role">
+            <p class="role-org">University of Idaho <span>2023–2025</span></p>
+            <h3>Computer Science Lab Instructor</h3>
+            <p>Helped students work through programming assignments, debug code, and develop practical problem-solving skills in the computer science lab.</p>
+          </article>
+          <article class="role">
+            <p class="role-org">404 Industries <span>2024</span></p>
+            <h3>Software Engineer</h3>
+            <p>Worked on a team building Error 404, a Unity and C# escape-room game with interactive puzzles and AI-generated quiz questions.</p>
+          </article>
         </div>
-
       </div>
     </section>
 
+    <section class="section shell" id="archive" aria-labelledby="archive-title">
+      <div class="section-heading archive-heading">
+        <h2 id="archive-title">Project archive</h2>
+        <div class="filters" role="group" aria-label="Filter archive projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ai" aria-pressed="false">Applied AI</button>
+          <button type="button" data-filter="web" aria-pressed="false">Software</button>
+        </div>
+      </div>
+      <p id="filter-result" class="visually-hidden" role="status"></p>
+      <div class="archive-grid">
+        <article data-project="web">
+          <h3><a href="https://github.com/skgtheking/secure-workflow-platform">Secure Workflow Platform</a></h3>
+          <p>Event-driven FastAPI backend with tenant isolation, attribute-based access control, and append-only audit logs.</p>
+          <p class="stack">FastAPI · PostgreSQL · Celery</p>
+        </article>
+        <article data-project="web">
+          <h3><a href="https://github.com/skgtheking/ResumeMagnet">ResumeMagnet</a></h3>
+          <p>A Next.js app that extracts text from uploaded PDF résumés for downstream processing.</p>
+          <p class="stack">Next.js · TypeScript · pdf-parse</p>
+        </article>
+        <article data-project="web">
+          <h3><a href="https://github.com/skgtheking/fuel-route-optimizer-api">Fuel Route Optimizer</a></h3>
+          <p>A route-planning API that finds fuel stops within a vehicle’s range and maps the proposed trip.</p>
+          <p class="stack">Django REST Framework · SciPy · OSRM</p>
+        </article>
+        <article data-project="web">
+          <h3><a href="https://github.com/skgtheking/spotter-eld-trip-planner">Spotter ELD Trip Planner</a></h3>
+          <p>A trip-planning project for electronic logging device workflows.</p>
+        </article>
+        <article data-project="ai">
+          <h3><a href="https://github.com/skgtheking/realtimeobjectdetection">Real-Time Object Detection</a></h3>
+          <p>A custom CNN and OpenCV tracker that detect and follow Xbox controllers through a webcam on a CPU.</p>
+          <p class="stack">TensorFlow · OpenCV</p>
+        </article>
+        <article data-project="ai">
+          <h3><a href="https://github.com/skgtheking/hand_mouse">Hand-Controlled Virtual Mouse</a></h3>
+          <p>Translates webcam hand landmarks into cursor movements and clicks.</p>
+          <p class="stack">Python · OpenCV · MediaPipe</p>
+        </article>
+        <article data-project="ai">
+          <h3><a href="https://github.com/skgtheking/face-mask-detection">Face Mask Detector</a></h3>
+          <p>A webcam classifier that combines OpenCV face detection with a support vector machine.</p>
+          <p class="stack">Python · OpenCV · scikit-learn</p>
+        </article>
+        <article data-project="ai">
+          <h3><a href="https://github.com/skgtheking/mood-playlist-generator">Mood-Based Playlist Generator</a></h3>
+          <p>Analyzes facial expressions in a short clip and uses the result to suggest a Spotify playlist.</p>
+          <p class="stack">React · FastAPI · Spotify Web API</p>
+        </article>
+        <article data-project="web">
+          <h3><a href="https://github.com/skgtheking/383--404">Error 404</a></h3>
+          <p>A team-built escape-room game with three levels, interactive puzzles, and AI-generated quiz questions.</p>
+          <p class="stack">Unity · C# · Python</p>
+        </article>
+        <article data-project="web">
+          <h3><a href="https://github.com/skgtheking/spotify-ad-skipper">Spotify Ad Muter</a></h3>
+          <p>A Chrome extension that detects and mutes ads in the Spotify web player.</p>
+          <p class="stack">JavaScript · Chrome Extensions</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div>
+        <p>I graduated from the University of Idaho with a B.S. in Computer Science and a minor in Mathematics. I’m based in Kolkata and work across full-stack software, backend systems, and applied AI.</p>
+        <p>I’m especially interested in how to measure the reliability of AI agents and turn their failures into reproducible tests.</p>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div class="socials">
-      <a href="https://linkedin.com/in/shubham-gupta-891a831b2/" target="_blank" rel="noopener">
-        <svg class="social-icon" viewBox="0 0 24 24"><path d="M22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24H22.23c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0zM7.09 20.45H3.63V9.04h3.46v11.41zm-1.73-13c-1.16 0-2.08-.93-2.08-2.08 0-1.15.93-2.08 2.08-2.08s2.08.93 2.08 2.08c0 1.15-.93 2.08-2.08 2.08zm14.66 13h-3.46v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67h-3.46V9.04h3.32v1.56h.05c.46-.87 1.59-1.79 3.28-1.79 3.5 0 4.15 2.31 4.15 5.31v6.34z"/></svg>
-      </a>
-      <a href="https://github.com/skgtheking" target="_blank" rel="noopener">
-        <svg class="social-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.1 0 0 .67-.21 2.2.82A7.65 7.65 0 018 4.58c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82 .44 1.09.16 1.9.08 2.1.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-      </a>
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="shell contact-inner">
+      <div>
+        <h2 id="contact-title">Let’s connect.</h2>
+        <p>Get in touch about software engineering, AI evaluation, or product collaborations.</p>
+      </div>
+      <div class="actions">
+        <a class="button button-primary" href="https://www.linkedin.com/in/shubham-gupta-891a831b2/">LinkedIn</a>
+        <a class="button button-outline" href="https://github.com/skgtheking">GitHub</a>
+        <a class="button button-outline" href="tel:+917044518251">Phone</a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Shubham Gupta</p>
+        <div>
+          <a href="assets/Resume.pdf">Résumé</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
     </div>
-    <p class="copyright">© 2026 Shubham Gupta. All rights reserved.</p>
   </footer>
-<script src="script.js"></script>
-</body>
-</html>
 </body>
 </html>
